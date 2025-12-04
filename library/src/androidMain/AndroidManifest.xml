@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.eodbytes.lib.permission">
+
+    <application>
+        <activity android:name=".PermissionProxyActivity"
+                  android:theme="@android:style/Theme.Translucent.NoTitleBar"
+                  android:launchMode="singleTask"
+                  android:excludeFromRecents="true"/>
+    </application>
+</manifest>
